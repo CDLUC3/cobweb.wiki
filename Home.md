@@ -1,0 +1,1 @@
+Cobweb is a lightweight open-source collaborative collection development platform supporting the creation of comprehensive web archives by coordinating the independent activities of the web archiving community.
